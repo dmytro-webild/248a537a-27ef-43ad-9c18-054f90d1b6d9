@@ -69,15 +69,15 @@ const DEFAULT_IMAGES: ImageOption[] = [
   {
     id: "3d-workflow",
     label: "3D Workflows",
-    src: "photo://futuristic developer workspace dark blue glow laptop",
-    alt: "Interactive 3D web design and WebGL development environment",
+    src: "https://img.b2bpic.net/free-photo/hacker-working-keyboard_23-2152004066.jpg",
+    alt: "Hacker working on a keyboard",
     tag: "Immersive 3D & WebGL Studio"
   },
   {
     id: "launch-ready",
     label: "Project Hub",
-    src: "photo://modern creative tech studio space blue violet lighting",
-    alt: "Creative web design studio workspace showcase",
+    src: "https://img.b2bpic.net/free-photo/bright-colorful-neon-background_23-2150689404.jpg",
+    alt: "Bright colorful neon background",
     tag: "Production-Ready Lead System"
   }
 ];
