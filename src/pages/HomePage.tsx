@@ -232,8 +232,8 @@ export default function HomePage() {
             }
           ]}
           buttonText="Submit Inquiry"
-          imageSrc="https://img.b2bpic.net/free-photo/teleworker-home-office-editing-documents-mockup-laptop_482257-121888.jpg"
-          imageAlt="Teleworker in home office editing documents on mockup laptop"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NQ06qTxBRfTH7jRcWQPpoQcsO5/uploaded-1797179931932-0cp7v6j7.jpg"
+          imageAlt="Mihir — Creative Web Developer"
           successText="Message sent. I will get back to you shortly."
           sendingText="Transmitting message..."
           errorText="Could not send. Please try again."

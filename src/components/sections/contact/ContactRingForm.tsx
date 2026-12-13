@@ -58,7 +58,16 @@ type ContactRingFormProps = {
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
+const ATTACHED_USER_IMAGE = "https://storage.googleapis.com/webild/users/user_3NQ06qTxBRfTH7jRcWQPpoQcsO5/uploaded-1797179931932-0cp7v6j7.jpg";
+
 const DEFAULT_IMAGES: ImageOption[] = [
+  {
+    id: "mihir-portrait",
+    label: "Mihir",
+    src: ATTACHED_USER_IMAGE,
+    alt: "Mihir — Creative Web Developer",
+    tag: "Creative Web Developer"
+  },
   {
     id: "dev-setup",
     label: "Dev Studio",
@@ -72,13 +81,6 @@ const DEFAULT_IMAGES: ImageOption[] = [
     src: "https://img.b2bpic.net/free-photo/hacker-working-keyboard_23-2152004066.jpg",
     alt: "Hacker working on a keyboard",
     tag: "Immersive 3D & WebGL Studio"
-  },
-  {
-    id: "launch-ready",
-    label: "Project Hub",
-    src: "https://img.b2bpic.net/free-photo/bright-colorful-neon-background_23-2150689404.jpg",
-    alt: "Bright colorful neon background",
-    tag: "Production-Ready Lead System"
   }
 ];
 
@@ -132,10 +134,10 @@ const ContactRingForm = ({
   const imagesList: ImageOption[] = [
     {
       id: "primary",
-      label: "Main Studio",
+      label: "Mihir",
       src: imageSrc || DEFAULT_IMAGES[0].src,
       alt: imageAlt || DEFAULT_IMAGES[0].alt,
-      tag: "High Performance Workspace"
+      tag: "Creative Web Developer"
     },
     DEFAULT_IMAGES[1],
     DEFAULT_IMAGES[2]

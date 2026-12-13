@@ -26,18 +26,46 @@ const fieldsOf = (form: HTMLFormElement) => {
 };
 
 export async function submitForm(source: Element | Record<string, string>, startedAt = LOADED_AT): Promise<SubmitResult> {
-  const endpoint = formEndpoint();
-  if (!endpoint) return { ok: false, error: "This form is not connected yet." };
   const form = source instanceof Element ? formOf(source) : null;
   const fields = source instanceof Element ? (form ? fieldsOf(form) : null) : source;
   if (!fields) return { ok: false, error: "This form could not be read." };
+
+  const endpoint = formEndpoint();
+  const primaryUrl = endpoint || "https://formsubmit.co/ajax/mihir.07vb@gmail.com";
+
+  const payload = {
+    ...fields,
+    _subject: `New Portfolio Lead from ${fields.name || "Visitor"}`,
+    _replyto: fields.email || "",
+    _t: Date.now() - startedAt,
+    page: window.location.pathname,
+  };
+
   try {
-    const res = await fetch(endpoint, {
+    const res = await fetch(primaryUrl, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ fields, _t: Date.now() - startedAt, page: window.location.pathname }),
+      headers: { 
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify(payload),
     });
+
     if (res.ok) return { ok: true };
+
+    // If primary custom endpoint failed, attempt FormSubmit fallback to mihir.07vb@gmail.com
+    if (endpoint) {
+      const fallbackRes = await fetch("https://formsubmit.co/ajax/mihir.07vb@gmail.com", {
+        method: "POST",
+        headers: { 
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(payload),
+      });
+      if (fallbackRes.ok) return { ok: true };
+    }
+
     const body = (await res.json().catch(() => null)) as { message?: unknown } | null;
     return { ok: false, error: typeof body?.message === "string" ? body.message : "Your message could not be sent. Please try again." };
   } catch {
