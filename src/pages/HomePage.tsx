@@ -164,35 +164,35 @@ export default function HomePage() {
           items={[
             {
               quote: "Mihir transformed our sports store concept into a dynamic WebGL showcase. The WhatsApp catalog integration works seamlessly for our customer inquiries.",
-              name: "Caleb Hayes",
-              role: "Sports Brand Client",
+              name: "Vikram Sharma",
+              role: "Vijayeebhava Sports Shop",
               imageSrc: "https://img.b2bpic.net/free-photo/successful-asian-businesswoman-with-colleagues_1262-2163.jpg",
               imageAlt: "Successful Asian businesswoman with colleagues"
             },
             {
               quote: "The Aurel Dental Clinic web experience Mihir developed is ultra-clean and highly responsive. Patient appointment inquiries doubled right after launch.",
-              name: "Leah Henderson",
+              name: "Priya Sharma",
               role: "Clinic Operations Director",
               imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-with-skateboard_23-2148601570.jpg",
               imageAlt: "Side view woman with skateboard"
             },
             {
               quote: "Our diagnostic service portal turned out crisp, accessible, and fast. The interactive sample collection inquiry flow is exceptionally smooth.",
-              name: "Ethan Morales",
+              name: "Rohan Mehta",
               role: "Pathology Lab Owner",
               imageSrc: "https://img.b2bpic.net/free-photo/couple-sitting-with-laptop-waiting-area_107420-85135.jpg",
               imageAlt: "Couple sitting with laptop in the waiting area"
             },
             {
               quote: "Mihir brought high-end 3D lighting and custom shaders to our landing page. The interaction depth is unlike anything on standard websites.",
-              name: "Abigail Fletcher",
+              name: "Kavya Nair",
               role: "Tech Product Lead",
               imageSrc: "https://img.b2bpic.net/free-photo/young-blonde-charming-female-isolated_176474-79042.jpg",
               imageAlt: "Young blonde charming female isolated"
             },
             {
               quote: "Working with Mihir was effortless. From initial 3D prototypes to production WebGL deployment, every detail felt fluid and polished.",
-              name: "Luke Carter",
+              name: "Aditya Verma",
               role: "Creative Studio Founder",
               imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-holding-mug_23-2148970132.jpg",
               imageAlt: "Medium shot man holding mug"
