@@ -1,0 +1,10 @@
+src/components/Layout.tsx
+src/components/sections/contact/ContactRingForm.tsx
+src/components/sections/faq/FaqRippleAccordion.tsx
+src/components/sections/features/FeaturesGlassSheen.tsx
+src/components/sections/features/ProcessRingSteps.tsx
+src/components/sections/footer/FooterRingHorizon.tsx
+src/components/sections/hero/HeroFloatingCard.tsx
+src/components/sections/product/ProductCardTiers.tsx
+src/components/sections/testimonial/TestimonialRingQuotes.tsx
+src/pages/HomePage.tsx
